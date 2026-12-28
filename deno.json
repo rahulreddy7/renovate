@@ -1,0 +1,5 @@
+{
+  "imports": {
+    "picocolors": "npm:picocolors@~1.0.0"
+  }
+}

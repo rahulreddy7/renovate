@@ -1,0 +1,16 @@
+{
+  "version": "5",
+  "specifiers": {
+    "npm:picocolors@1.0": "1.0.0"
+  },
+  "npm": {
+    "picocolors@1.0.0": {
+      "integrity": "sha512-1fygroTLlHu66zi26VoTDv8yRgm0Fccecssto+MhsZ0D/DGW2sm8E8AjW7NU5VVTRt5GxbeZ5qBuJr+HyLYkjQ=="
+    }
+  },
+  "workspace": {
+    "dependencies": [
+      "npm:picocolors@1.0"
+    ]
+  }
+}
